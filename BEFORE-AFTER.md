@@ -1,0 +1,44 @@
+# Before and after: Dec 21 2026 focus keyword fix (wizztv4k.shop)
+
+Focus keywords were not changed on any page. Nothing is committed or pushed.
+
+| Page | Focus keyword | Title before | Title after | H1 before | H1 after |
+|---|---|---|---|---|---|
+| / | 4k iptv subscription | WizzTV: 4K IPTV Subscription With Honest Quality Labels | WizzTV: 4K IPTV Subscription With Honest Quality Labels (unchanged) | WizzTV: a 4K IPTV subscription that tells you what is really 4K | WizzTV: a 4K IPTV subscription that tells you what is really 4K (unchanged) |
+| /about | (none) | WizzTV: Who We Are and How Our Quality Labels Work | WizzTV: Who We Are and How Our Quality Labels Work (unchanged) | About WizzTV and how we label quality | About WizzTV and how we label quality (unchanged) |
+| /blog | 4k iptv guides | WizzTV: 4K IPTV Guides on Blur, Resolution and HDMI | WizzTV: 4K IPTV Guides on Blur, Resolution and HDMI (unchanged) | 4K IPTV guides from the WizzTV support team | 4K IPTV guides from the WizzTV support team (unchanged) |
+| /blog/4k-iptv-hdmi-settings | 4k iptv hdmi settings | WizzTV: 4K IPTV HDMI Settings for TV, Box and Receiver | WizzTV: 4K IPTV HDMI Settings for TV, Box and Receiver (unchanged) | 4K IPTV HDMI settings: cable, input mode and receiver, one by one | 4K IPTV HDMI settings: cable, input mode and receiver, one by one (unchanged) |
+| /blog/4k-vs-1080p-iptv | 4k vs 1080p iptv | WizzTV: 4K vs 1080p IPTV, and When You Can See It | WizzTV: 4K vs 1080p IPTV, and When You Can See It (unchanged) | 4K vs 1080p IPTV: what you can actually see from your sofa | 4K vs 1080p IPTV: what you can actually see from your sofa (unchanged) |
+| /blog/iptv-blurry-on-4k-tv | iptv blurry on 4k tv | WizzTV: IPTV Blurry on 4K TV? Seven Checks That Fix It | WizzTV: IPTV Blurry on 4K TV? Seven Checks That Fix It (unchanged) | IPTV blurry on 4K TV: seven checks, in the order that finds the fault fastest | IPTV blurry on 4K TV: seven checks, in the order that finds the fault fastest (unchanged) |
+| /channels | 4k iptv channels | WizzTV: 4K IPTV Channels, Labelled 4K, FHD or HD | WizzTV: 4K IPTV Channels, Labelled 4K, FHD or HD (unchanged) | 4K IPTV channels: what the 4K, FHD and HD labels tell you | 4K IPTV channels: what the 4K, FHD and HD labels tell you (unchanged) |
+| /contact | (none) | WizzTV: Contact Support on WhatsApp, Any Hour | WizzTV: Contact Support on WhatsApp, Any Hour (unchanged) | Contact WizzTV support on WhatsApp | Contact WizzTV support on WhatsApp (unchanged) |
+| /devices | iptv supported devices | WizzTV: IPTV Supported Devices and Their 4K Limits | WizzTV: IPTV Supported Devices and Their 4K Limits (unchanged) | IPTV supported devices, and which of them can show 4K | IPTV supported devices, and which of them can show 4K (unchanged) |
+| /faq | iptv faq | WizzTV: IPTV FAQ on 4K, Screens, Trials and Refunds | WizzTV: IPTV FAQ on 4K, Screens, Trials and Refunds (unchanged) | IPTV FAQ: straight answers before you subscribe | IPTV FAQ: straight answers before you subscribe (unchanged) |
+| /features | iptv features | WizzTV: IPTV Features in Every Plan, From EPG to 4K | WizzTV: IPTV Features Explained, From 99.9% Uptime to EPG | IPTV features in every WizzTV plan, and what each does for the picture | IPTV features in every WizzTV plan, and what each does for the picture (unchanged) |
+| /free-trial | iptv free trial | WizzTV: IPTV Free Trial to Test 4K on Your Own Screen | WizzTV: IPTV Free Trial With a Pass Mark for Each 4K Test | IPTV free trial: ask on WhatsApp and judge 4K on your screen | IPTV free trial: ask on WhatsApp and judge 4K on your screen (unchanged) |
+| /pricing | iptv subscription plans | WizzTV: IPTV Subscription Plans From $5.75 a Month in 4K | WizzTV: IPTV Subscription Plans From $5.75 a Month in 4K (unchanged) | WizzTV IPTV subscription plans for 4K, by term and screens | WizzTV IPTV subscription plans for 4K, by term and screens (unchanged) |
+| /reseller | iptv reseller program | WizzTV: IPTV Reseller Program, Credits From $399 | WizzTV: IPTV Reseller Program, Credits From $399 (unchanged) | IPTV reseller program: credits for your own clients | IPTV reseller program: credits for your own clients (unchanged) |
+| /setup | iptv setup guide | WizzTV: IPTV Setup Guide With the Settings for 4K | WizzTV: IPTV Setup Guide With the Settings for 4K (unchanged) | IPTV setup guide: pick your device, then set it up for 4K | IPTV setup guide: pick your device, then set it up for 4K (unchanged) |
+| /setup/iptv-android-tv | iptv android tv setup | WizzTV: IPTV Android TV Setup, Google TV and Shield | WizzTV: IPTV Android TV Setup, 2160p and Frame Rate Match | IPTV Android TV setup, from Google Play to frame rate matching | IPTV Android TV setup, from Google Play to frame rate matching (unchanged) |
+| /setup/iptv-apple-tv | iptv apple tv setup | WizzTV: IPTV Apple TV Setup With Match Content for 4K | WizzTV: IPTV Apple TV Setup With Match Content for 4K (unchanged) | IPTV Apple TV setup with Match Content for a clean 4K picture | IPTV Apple TV setup with Match Content for a clean 4K picture (unchanged) |
+| /setup/iptv-firestick | iptv firestick setup | WizzTV: IPTV Firestick Setup for 4K, Step by Step | WizzTV: IPTV Firestick Setup for 4K, Step by Step (unchanged) | IPTV Firestick setup for 4K: install, log in, set the picture | IPTV Firestick setup for 4K: install, log in, set the picture (unchanged) |
+| /setup/iptv-google-tv-streamer | iptv google tv streamer setup | WizzTV: IPTV Google TV Streamer Setup for 4K and HDR | WizzTV: IPTV Google TV Streamer Setup for 4K and HDR (unchanged) | Google TV Streamer IPTV setup for 4K, HDR and a small box | IPTV Google TV Streamer setup for 4K, HDR and a small box |
+| /setup/iptv-iphone-ipad | iptv iphone and ipad setup | WizzTV: IPTV iPhone and iPad Setup, With AirPlay to 4K | WizzTV: IPTV iPhone and iPad Setup, AirPlay and 25 Mbps | IPTV iPhone and iPad setup: the app, the login and a 4K picture on your TV | IPTV iPhone and iPad setup: the app, the login and a 4K picture on your TV (unchanged) |
+| /setup/iptv-lg-tv | iptv lg tv setup | WizzTV: IPTV LG TV Setup on webOS and Picture Modes | WizzTV: IPTV LG TV Setup on webOS and Picture Modes (unchanged) | IPTV LG TV setup on webOS, with Cinema mode and TruMotion | IPTV LG TV setup on webOS, with Cinema mode and TruMotion (unchanged) |
+| /setup/iptv-mag-box | iptv mag box setup | WizzTV: IPTV MAG Box Setup, Portal and 4K Output Mode | WizzTV: IPTV MAG Box Setup, Portal and 4K Output Mode (unchanged) | MAG box IPTV setup: the portal address, the MAC and the 2160p output | IPTV MAG box setup: the portal address, the MAC and the 2160p output |
+| /setup/iptv-nvidia-shield | iptv nvidia shield setup | WizzTV: IPTV Nvidia Shield Setup, AI Upscaling and 4K | WizzTV: IPTV Nvidia Shield Setup, AI Upscaling and 4K (unchanged) | Nvidia Shield IPTV setup, with AI upscaling set the right way | IPTV Nvidia Shield setup, with AI upscaling set the right way |
+| /setup/iptv-samsung-tv | iptv samsung tv setup | WizzTV: IPTV Samsung TV Setup on Tizen, With Picture Tips | WizzTV: IPTV Samsung TV Setup on Tizen, With Picture Tips (unchanged) | IPTV Samsung TV setup on Tizen, with the picture settings | IPTV Samsung TV setup on Tizen, with the picture settings (unchanged) |
+| /setup/iptv-windows-pc | iptv windows pc setup | WizzTV: IPTV Windows PC Setup, Hardware Decoding for 4K | WizzTV: IPTV Windows PC Setup, Hardware Decoding for 4K (unchanged) | IPTV Windows PC setup with hardware decoding for 4K | IPTV Windows PC setup with hardware decoding for 4K (unchanged) |
+| /support | iptv not working | WizzTV: IPTV Not Working? Fix Blur, Black Screen, Login | WizzTV: IPTV Not Working? Fix Blur, Black Screen, Login (unchanged) | IPTV not working? Match the symptom, then fix it | Fixing IPTV not working on a 4K screen: match the symptom first |
+
+## Metas that changed
+
+- /features
+  - before: WizzTV lists the IPTV features of every plan: 4K and FHD streams, a TV guide, Xtream and M3U logins, 99.9% uptime, 24/7 WhatsApp help and a 5-day refund.
+  - after: WizzTV explains each of its IPTV features by what it changes on screen: 4K and FHD labels, the TV guide, two login types, 99.9% uptime and a 5-day refund.
+- /pricing
+  - before: WizzTV IPTV subscription plans: $35 for 3 months, $49 for 6 or $69 for 12 on one screen, 4K in every plan. A second screen is 10% off: $63, $88.20 or $124.20.
+  - after: WizzTV IPTV subscription plans: $35 for 3 months, $49 for 6 or $69 for 12 on one screen, 4K in every plan. A second screen costs twice that, less 10%.
+- /reseller
+  - before: WizzTV runs an IPTV reseller program with credit packages of 120 to 600 credits, from $399 to $1,999. One credit equals one month on one client connection.
+  - after: WizzTV sells its IPTV reseller program as credit packs: 120 to 600 credits for $399 to $1,999, each credit covering one month of one client connection.

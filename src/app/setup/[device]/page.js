@@ -52,7 +52,7 @@ export default async function GuidePage({ params }) {
         <Steps items={g.steps} />
       </Section>
       <Section narrow>
-        <h2>The 4K settings for {g.device}</h2>
+        <h2>{g.settingsH2}</h2>
         <p>{rich('Change these once. Menu names follow the system version, so search the settings for the first word if one is missing. The [settings card](/setup/) gives the same advice for other devices.')}</p>
         <ul className="wz-list wz-list--num">{g.settings.map((s, i) => <li key={i}>{rich(s)}</li>)}</ul>
       </Section>
@@ -65,7 +65,7 @@ export default async function GuidePage({ params }) {
       </Section>
       <CtaBand
         title={`Need a hand with ${g.device}?`}
-        text="Tell us the model and the step you reached. Replies come on WhatsApp, day or night."
+        text={g.closing}
         waText={`Hello WizzTV, I need help with 4K setup on ${g.device}. I am at step: `}
         waLabel="Get setup help"
       />

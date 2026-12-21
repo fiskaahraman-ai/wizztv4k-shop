@@ -3,16 +3,16 @@
 import { guides } from './guides.js';
 
 const guideLink = {
-  firestick: 'Firestick and Fire TV steps',
-  'android-tv': 'Android TV and Google TV steps',
-  'samsung-tv': 'Samsung Tizen steps',
-  'lg-tv': 'LG webOS steps',
-  'apple-tv': 'Apple TV steps',
-  'windows-pc': 'Windows PC steps',
-  'mag-box': 'MAG box steps',
-  'nvidia-shield': 'Nvidia Shield steps',
-  'google-tv-streamer': 'Google TV Streamer steps',
-  'iphone-ipad': 'iPhone and iPad steps',
+  firestick: 'Firestick IPTV setup',
+  'android-tv': 'Android TV IPTV setup',
+  'samsung-tv': 'Samsung TV IPTV setup',
+  'lg-tv': 'LG TV IPTV setup',
+  'apple-tv': 'Apple TV IPTV setup',
+  'windows-pc': 'Windows PC IPTV setup',
+  'mag-box': 'MAG box IPTV setup',
+  'nvidia-shield': 'Nvidia Shield IPTV setup',
+  'google-tv-streamer': 'Google TV Streamer IPTV setup',
+  'iphone-ipad': 'iPhone and iPad IPTV setup',
 };
 const guideRow = (g) => `[${guideLink[g.key]}](/setup/iptv-${g.key}/)`;
 
@@ -44,7 +44,7 @@ export const pages = {
       {
         alt: true,
         blocks: [
-          { t: 'h2', x: 'Reading the quality label before you play' },
+          { t: 'h2', x: 'Reading the label on 4K IPTV channels before you play' },
           { t: 'p', x: 'We do not publish a fixed list of 4K channels, because the line-up changes and a list on a web page would be wrong within weeks. The label in the player is the source of truth. Here is what each one means for your screen.' },
           {
             t: 'table',
@@ -70,7 +70,7 @@ export const pages = {
               { title: 'Change the settings, not the stream', body: 'If both look soft, the cause is on your side. Run the [settings card for your device](/setup/) and compare again.' },
             ],
           },
-          { t: 'p', x: 'Still soft after the settings? The [seven-check guide for a blurry picture](/blog/iptv-blurry-on-4k-tv/) covers decoder, motion and source, and [plans for one, two or three screens](/pricing/) start at $35 with 4K included.' },
+          { t: 'p', x: 'Still soft after the settings? The [seven-check guide for a blurry picture](/blog/iptv-blurry-on-4k-tv/) covers decoder, motion and source, and [IPTV subscription plans for one, two or three screens](/pricing/) start at $35 with 4K included. Run the same two-minute test on any of the 4K IPTV channels in the line-up before you commit to a term.' },
         ],
       },
     ],
@@ -85,7 +85,7 @@ export const pages = {
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'What is in every plan' },
+          { t: 'h2', x: 'IPTV features in every plan' },
           {
             t: 'table',
             caption: 'Included features and what each one means on your screen',
@@ -96,7 +96,7 @@ export const pages = {
               ['200,000+ movies and series', 'On demand, started at any time from the player.', 'Player film and series menu'],
               ['TV guide (EPG)', 'A programme grid for live channels, which fills a few minutes after the first launch.', 'Player guide settings'],
               ['Xtream Codes and M3U logins', 'Two ways to sign in, so almost any modern player works.', 'Login screen of the player'],
-              ['99.9% server uptime', 'The service itself is up almost all the time. A stall at one moment is more often your line.', '[Fault table](/support/)'],
+              ['99.9% server uptime', 'The service itself is up almost all the time. A stall at one moment is more often your line.', '[IPTV not working fault table](/support/)'],
               ['24/7 WhatsApp support', 'A person replies at any hour. Send the device and the problem in your first message.', '[Contact page](/contact/)'],
               ['Free trial on request', 'A test login to judge the picture first.', '[Free trial](/free-trial/)'],
               ['5-day refund window', 'Covers technical problems that stay unresolved.', '[Refund policy](/refund-policy/)'],
@@ -111,7 +111,7 @@ export const pages = {
           { t: 'p', x: 'Xtream Codes is a server address with a username and a password. The player uses it to build the channel list, the film library and the TV guide on its own. M3U is a single playlist link: it gives channels, and the guide may need a separate link. If your player offers both, choose Xtream Codes.' },
           { t: 'p', x: 'Samsung, LG, Apple TV and Firestick players mostly ask for Xtream details. A PC with VLC is the exception, since VLC opens an M3U link directly. Each [device guide](/setup/) says which login to use, and the [devices table](/devices/) shows them side by side.' },
           { t: 'h2', x: 'Features we do not claim' },
-          { t: 'p', x: 'There is no cloud DVR, no catch-up promise and no fixed list of 4K channels in this table, because none of them is a confirmed part of the plan. If a feature is not on this page, ask on WhatsApp before you order and we answer honestly.' },
+          { t: 'p', x: 'There is no cloud DVR, no catch-up promise and no fixed list of 4K channels in this table, because none of them is a confirmed part of the plan. If one of the IPTV features you need is not on this page, ask on WhatsApp before you order and we answer honestly.' },
         ],
       },
     ],
@@ -127,7 +127,7 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Compatibility table, with the 4K limit of each' },
+          { t: 'h2', x: 'IPTV supported devices: the 4K limit of each' },
           {
             t: 'table',
             caption: 'Ten devices with guides: where the player comes from, the login and the 4K limit',
@@ -155,7 +155,7 @@ export const pages = {
           { t: 'p', x: 'Android phones and tablets from Google Play run the same players as the TV versions, and a phone screen rarely needs more than the FHD label; Apple phones and tablets have their [own guide](/setup/iptv-iphone-ipad/), and a [MAG box](/setup/iptv-mag-box/) uses a portal address instead of an app. A Mac plays an M3U link in VLC the way a Windows PC does.' },
           { t: 'h2', x: 'A TV with no player app' },
           { t: 'p', x: 'An older smart TV or a monitor with no store is not a dead end. A Fire TV Stick 4K or an Android TV box on an HDMI port turns almost any 4K screen into a supported device, and it usually looks better than the TV\'s own app. Game consoles and cable-company boxes are the ones that usually cannot run a player.' },
-          { t: 'p', x: 'Not on the list? Send the exact model on WhatsApp before you buy. We say yes or no, and the 5-day refund window for unresolved technical problems applies to every plan. The [setup hub](/setup/) lists what to have ready, and the [4K against 1080p guide](/blog/4k-vs-1080p-iptv/) tells you whether a stick is worth buying for a smaller screen.' },
+          { t: 'p', x: 'Not among the IPTV supported devices above? Send the exact model on WhatsApp before you buy. We say yes or no, and the 5-day refund window for unresolved technical problems applies to every plan. The [IPTV setup guide](/setup/) lists what to have ready, and the [4K against 1080p guide](/blog/4k-vs-1080p-iptv/) tells you whether a stick is worth buying for a smaller screen.' },
         ],
       },
     ],
@@ -182,7 +182,7 @@ export const pages = {
               linkText: guideLink[g.key],
             })),
           },
-          { t: 'p', x: 'A device that is not here, such as an Android phone or a Formuler box, follows the same four parts: a player, a login type, your details and a first load. The [devices page](/devices/) says which login each one uses.' },
+          { t: 'p', x: 'A device that is not here, such as an Android phone or a Formuler box, follows the same four parts: a player, a login type, your details and a first load. The [supported devices for IPTV](/devices/) page says which login each one uses.' },
         ],
       },
       {
@@ -195,14 +195,14 @@ export const pages = {
       },
       {
         blocks: [
-          { t: 'h2', x: 'What to gather before any setup' },
+          { t: 'h2', x: 'What to gather before the IPTV setup guide for your device' },
           { t: 'ul', items: [
             'Your sign-in: server address, username and password, or the M3U link. [Request it on WhatsApp](wa:trial) if it has not come through.',
             'The exact model name of the TV or box, for the day you need help.',
             'A real speed test taken on the TV or box itself, since that number decides which label you can use (see [what a plan needs from your line](/pricing/)).',
             'Ten minutes with the remote and no one else changing the channel.',
           ] },
-          { t: 'p', x: 'After the install, [what each quality label means](/channels/) tells you what to expect, and if something stops, the [fix table for a failing stream](/support/) is the next stop.' },
+          { t: 'p', x: 'Once you have worked through this IPTV setup guide, [what each quality label means](/channels/) tells you what to expect, and if something stops, the [fix table for a failing stream](/support/) is the next stop.' },
         ],
       },
     ],
@@ -211,13 +211,13 @@ export const pages = {
 
   support: {
     meta: 'support',
-    h1: 'IPTV not working? Match the symptom, then fix it',
-    lead: 'If your IPTV is not working, the fastest route is to name the symptom first. The table below matches the six most common faults to their usual cause and a fix you can try in a minute or two. A soft picture is the commonest report, and it is usually a setting, not a broken stream.',
+    h1: 'Fixing IPTV not working on a 4K screen: match the symptom first',
+    lead: 'Is it IPTV not working on a single TV, or on every screen in the house? Start by naming the symptom, because the fix follows from it. The table below pairs the six most common faults to their usual cause and a fix you can try in a minute or two. A soft picture is the commonest report, and it is usually a setting, not a broken stream.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Support', href: '/support/' }],
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'Symptom, cause and fix' },
+          { t: 'h2', x: 'Symptom, cause and fix for IPTV not working' },
           {
             t: 'table',
             caption: 'Common IPTV faults, the usual cause and what to do',
@@ -247,7 +247,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Still not working?', text: 'Message support on WhatsApp with the three details above.', waText: 'Hello WizzTV, something is not working. Device: ; channel and label: ; what I see: ', waLabel: 'Message support', href: '/setup/', hrefLabel: 'open the settings card' },
+    cta: { title: 'Still not working?', text: 'Still seeing IPTV not working after the table? Message support on WhatsApp with the three details above.', waText: 'Hello WizzTV, something is not working. Device: ; channel and label: ; what I see: ', waLabel: 'Message support', href: '/setup/', hrefLabel: 'open the settings card' },
   },
 
   'free-trial': {
@@ -258,7 +258,7 @@ export const pages = {
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'How to ask for the trial' },
+          { t: 'h2', x: 'How to ask for an IPTV free trial' },
           { t: 'ol', items: [
             'Press the WhatsApp button below. The message is written for you.',
             'Add your device model and your country.',
@@ -277,7 +277,7 @@ export const pages = {
               ['Guide and search', 'Open the TV guide and search for a title', 'Guide fills and the search finds results'],
             ],
           },
-          { t: 'p', x: 'If a test fails, check the [fault table](/support/) before you judge the service, since a setting is the likelier cause. After the trial, [the plans](/pricing/) start at $35 for 3 months with 4K included.' },
+          { t: 'p', x: 'If a test fails, check the [fault table](/support/) before you judge the service, since a setting is the likelier cause. A good IPTV free trial ends with a clear yes or no. After it, [the plans](/pricing/) start at $35 for 3 months with 4K included.' },
         ],
       },
     ],
@@ -293,7 +293,7 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'How credits work' },
+          { t: 'h2', x: 'How credits work in the IPTV reseller program' },
           { t: 'ul', items: [
             'One credit is one month of one connection for one client.',
             'A client on a 3-month term uses 3 credits, a 12-month client uses 12.',
@@ -305,7 +305,7 @@ export const pages = {
             'Who handles first-line support. Clients with a soft picture usually need the [settings card](/setup/), and you can send them the link.',
             'The label scale: your clients see 4K, FHD or HD per channel, so promise only what the label says.',
           ] },
-          { t: 'p', x: 'See what a retail buyer pays on the [plans page](/pricing/), so your own prices make sense next to it.' },
+          { t: 'p', x: 'See what a retail buyer pays on the [plans page](/pricing/), so your own prices make sense next to it. Ask for the credit list before you join the IPTV reseller program.' },
         ],
       },
     ],
@@ -321,24 +321,25 @@ export const pages = {
     sections: [
       {
         blocks: [
+          { t: 'h2', x: 'IPTV FAQ for buyers: plans, picture and logins' },
           { t: 'faq', items: [
             { q: 'Is every channel in 4K?', a: 'No. Each stream is labelled 4K, FHD or HD in the player. The [channel page](/channels/) explains what each label asks of your screen and your line.' },
             { q: 'How much does a WizzTV subscription cost?', a: 'With one screen you pay $35 for 3 months, $49 for 6 or $69 for 12. A second screen lifts that to $63, $88.20 and $124.20, and a third to $105, $147 and $207. The [plan page](/pricing/) shows each one with its monthly figure.' },
             { q: 'Can I try it before I pay?', a: 'Yes. A free trial is available on request through WhatsApp. See [what to test in the trial](/free-trial/).' },
             { q: 'How many screens can watch at once?', a: 'Your plan sets it at 1, 2 or 3 screens playing in the same moment. What counts is simultaneous playback, not how many devices have the app installed.' },
             { q: 'What speed does 4K need?', a: 'As a rule of thumb about 25 Mbps of real speed per 4K stream, measured on the TV itself. The [speed table by screen count](/pricing/) shows two and three screens too.' },
-            { q: 'Which devices work?', a: 'Fire TV sticks and cubes, Android TV and Google TV, the [Nvidia Shield](/setup/iptv-nvidia-shield/), the [Google TV Streamer](/setup/iptv-google-tv-streamer/), [MAG boxes](/setup/iptv-mag-box/), Samsung and LG sets, Apple TV, [iPhone and iPad](/setup/iptv-iphone-ipad/), Windows and Mac. Which of them can reach 4K is in the [device list](/devices/).' },
+            { q: 'Which devices work?', a: 'Fire TV sticks and cubes, Android TV and Google TV, the [Nvidia Shield](/setup/iptv-nvidia-shield/), the [Google TV Streamer](/setup/iptv-google-tv-streamer/), [MAG boxes](/setup/iptv-mag-box/), Samsung and LG sets, Apple TV, [iPhone and iPad](/setup/iptv-iphone-ipad/), Windows and Mac. Which of them can reach 4K is in the [list of supported devices for IPTV](/devices/).' },
             { q: 'Do I need a special box?', a: 'No. A device with a player app is enough. A TV without an app store can use a Fire TV Stick 4K or an Android box on its HDMI port.' },
             { q: 'What is the difference between Xtream Codes and M3U?', a: 'Xtream Codes means a server address, a username and a password, from which the app builds lists and guide on its own. M3U is a single playlist link. Prefer Xtream when the player offers a choice.' },
             { q: 'What is the refund policy?', a: 'A 5-day refund window covers technical problems we cannot resolve. Details are on the [refund policy](/refund-policy/) page.' },
             { q: 'Is it written WizzTV or Wizz TV?', a: 'We write WizzTV. Many people type Wizz TV or wizztv4k when they search, and all of them reach wizztv4k.shop.' },
             { q: 'Which regions do you serve?', a: 'USA, Canada and Europe. If you live elsewhere, ask on WhatsApp first.' },
-            { q: 'Can I resell WizzTV to my own clients?', a: 'Yes. Resellers buy credits, and one credit covers one month on one connection. The [reseller program](/reseller/) page has the details.' },
+            { q: 'Can I resell WizzTV to my own clients?', a: 'Yes. Resellers buy credits, and one credit covers one month on one connection. The [IPTV reseller program](/reseller/) page has the details.' },
           ] },
         ],
       },
     ],
-    cta: { title: 'Your question is not here?', text: 'Ask on WhatsApp and a person answers at any hour.', waText: 'Hello WizzTV, I have a question about the 4K plans: ', waLabel: 'Ask a question' },
+    cta: { title: 'Your question is not here?', text: 'Not in this IPTV FAQ? Ask on WhatsApp and a person answers at any hour.', waText: 'Hello WizzTV, I have a question about the 4K plans: ', waLabel: 'Ask a question' },
   },
 
   about: {
@@ -351,7 +352,7 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'What we sell' },
-          { t: 'p', x: 'A subscription with 40,000+ live channels, 200,000+ movies and series on demand, a TV guide and logins for Xtream Codes and M3U. The full list is on the [features page](/features/), the prices on the [plans page](/pricing/).' },
+          { t: 'p', x: 'A [4K IPTV subscription](/) with 40,000+ live channels, 200,000+ movies and series on demand, a TV guide and logins for Xtream Codes and M3U. The full list of IPTV features is on the [features page](/features/), the prices on the [plans page](/pricing/).' },
           { t: 'h2', x: 'Why the labels exist' },
           { t: 'p', x: 'Plenty of services print 4K on every banner. Then a customer with a 65 inch TV opens a channel that is really HD scaled up and blames the TV. A label per stream settles that argument before it starts, and the [settings card](/setup/) removes the other common cause, which is the default setup.' },
           { t: 'h2', x: 'How the name is written' },
@@ -380,7 +381,7 @@ export const pages = {
             'For a fault: the channel, the label it shows (4K, FHD or HD) and the time.',
           ] },
           { t: 'h2', x: 'Before you write' },
-          { t: 'p', x: 'Many questions are answered already. Check the [fault table](/support/) for a problem, the [FAQ](/faq/) for the plans, or the [free trial page](/free-trial/) for what a test covers.' },
+          { t: 'p', x: 'Many questions are answered already. Check the [IPTV not working fault table](/support/) for a problem, the [IPTV FAQ for the plans](/faq/), or the [IPTV free trial page](/free-trial/) for what a test covers.' },
         ],
       },
     ],

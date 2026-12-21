@@ -47,3 +47,9 @@
 - Each new guide has updated 2026-12-21, a focus keyword in keyword-map.md, a title and meta scored in snippets.md, a BreadcrumbList (guide template), at least 3 contextual inbound links (internal-links.md), and its own entry in the 4K settings card.
 - Guide pages now show their own updated date and dateModified (g.updated) instead of site.updated; the same for content pages (meta updated) and blog posts. Android TV, Firestick, Apple TV and Windows PC guides, /devices/, /setup/ and /faq/ got new contextual links and a bumped updated date. The setup hub uses two columns for ten cards.
 - Blog posts: each got only the points that competitors cover and we did not (real resolution and bitrate check in VLC, second-screen test, sharpness, Netflix 15/5 Mbps benchmark, HDMI switch boxes, Match Dynamic Range at 24 to 30 frames, enhanced mode fallback). Details and URLs in competitor-gap.md. All three updated 2026-12-21.
+
+## Dec 21 2026 focus keyword fix
+- Focus keywords unchanged. Each indexable page now has the keyword in title, H1, first 100 words, meta, one H2, the closing paragraph, 4-5 exact uses in total, and 2+ contextual inbound anchors with the keyword or a variant (setup hub and devices table now link each guide as "<Device> IPTV setup").
+- Home hero alt now names the 4K IPTV subscription; each guide has its own settings H2 and closing text (settingsH2, closing fields in guides.js).
+- Titles rewritten (DNA pattern "WizzTV: keyword, spec hook"): features, free-trial, android-tv guide, iphone-ipad guide; metas: pricing (dropped $63/$88.20/$124.20, not in body), features, reseller; support H1 and lead rewritten. Old text kept as runner-up in snippets.md. Before/after in BEFORE-AFTER.md.
+- `updated` set to 2026-12-21 only on pages whose content changed.

@@ -8,9 +8,9 @@ export const posts = [
     published: '2026-12-20',
     updated: '2026-12-21',
     keyword: 'iptv blurry on 4k tv',
-    lead: 'When IPTV looks blurry on a 4K TV, the cause is usually one of seven things, and five of them are settings on your side. Run the checks below in order: each takes about two minutes, and the first one rules out the stream itself. Most people find the fault by check four.',
+    lead: 'IPTV blurry on 4K TV is usually one of seven things, and five of them are settings on your side. Run the checks below in order: each takes about two minutes, and the first one rules out the stream itself. Most people find the fault by check four.',
     blocks: [
-      { t: 'h2', x: 'First, decide whether the stream or your setup is soft' },
+      { t: 'h2', x: 'First, decide whether IPTV blurry on 4K TV comes from the stream or your setup' },
       { t: 'p', x: 'A 4K television only shows detail the source contains. A channel labelled HD is 1280 x 720 pixels, and a 65 inch panel can only stretch those pixels, so it looks soft however well the TV is set. That is a property of the channel, not a fault. A channel labelled 4K is 3840 x 2160 pixels and should look clearly sharper than an FHD one on the same screen.' },
       { t: 'p', x: 'The quick test is a comparison. Open a channel labelled 4K and one labelled FHD, both with plenty of movement. If the 4K one is not visibly crisper, the problem is in your setup and the checks below apply. The [channel page](/channels/) explains what each label means.' },
       { t: 'p', x: 'Two more tests save time. First, play the same channel on a second screen, such as a laptop or a phone: if it is sharp there and soft on the TV, the fault is on the TV side; if it is soft on both, look at the channel or the line. Second, read the real resolution. In VLC on a PC choose Tools, Codec Information and look at the resolution row: 3840 x 2160 is true 4K, while 1920 x 1080 under a 4K label means the source is upscaled. The Statistics tab shows the input bitrate, and a 4K picture on a very low bitrate looks soft even at the right resolution.' },
@@ -53,7 +53,7 @@ export const posts = [
           { q: 'Should I switch the TV to game mode?', a: 'For a box used only for IPTV, no. Game mode turns off processing that helps film quality. Use it only if the lag in menus bothers you.' },
         ],
       },
-      { t: 'p', x: 'Still soft after all seven? Send the device, the channel and its label to support on WhatsApp, as the [fault table](/support/) describes. If you have not tried the service yet, a [free trial](/free-trial/) lets you run these checks before you pay.' },
+      { t: 'p', x: 'If IPTV blurry on 4K TV persists after all seven checks, send the device, the channel and its label to support on WhatsApp, as the [fault table](/support/) describes. If you have not tried the service yet, an [IPTV free trial](/free-trial/) lets you run these checks before you pay.' },
     ],
   },
   {
@@ -66,7 +66,7 @@ export const posts = [
     keyword: '4k vs 1080p iptv',
     lead: 'In 4K vs 1080p IPTV, 4K shows extra detail only when you sit close enough to a large enough screen. For a typical 55 inch TV that means closer than about 7 feet; from further back, a clean FHD stream looks the same and uses a third of the bandwidth. The table below gives the distance for each screen size, so you can pick the label that suits your room.',
     blocks: [
-      { t: 'h2', x: 'The short answer: it depends on how far you sit' },
+      { t: 'h2', x: 'The short answer for 4K vs 1080p IPTV: it depends on how far you sit' },
       { t: 'p', x: 'A person with normal eyesight cannot separate two points closer than about one arc-minute of vision. Work that through for a 16:9 screen and you get a simple rule: a 1080p picture shows no more detail than your eye can resolve once you sit further away than about 1.6 times the screen diagonal. Beyond that line, a 4K picture of the same scene looks the same, pixel for pixel, because your eye cannot see the extra pixels.' },
       { t: 'p', x: 'This is a model, not a law. People differ, and good 4K streams are usually better encoded than weak FHD ones, which helps on any seat. Treat the table as the point where the argument for 4K starts to weaken.' },
       { t: 'h2', x: 'Seat distance table' },
@@ -119,7 +119,7 @@ export const posts = [
           { q: 'Will 4K use more data than FHD?', a: 'Yes, roughly three times as much as a rule of thumb. If your line is limited, FHD on the bedroom screens leaves room for 4K in the lounge.' },
         ],
       },
-      { t: 'p', x: 'Ready to test on your own screen? Ask for a [free trial](/free-trial/) and run a 4K and an FHD channel side by side from your own seat.' },
+      { t: 'p', x: 'Ready to settle 4K vs 1080p IPTV on your own screen? Ask for a [free trial for IPTV](/free-trial/) and run a 4K and an FHD channel side by side from your own seat.' },
     ],
   },
   {
@@ -132,7 +132,7 @@ export const posts = [
     keyword: '4k iptv hdmi settings',
     lead: 'Getting the 4K IPTV HDMI settings right means checking three things between the box and the screen: the cable grade, the input mode on the TV, and anything in the middle such as a receiver or a soundbar. A wrong setting rarely breaks the picture completely; it caps it at 1080p, drops HDR or adds sparkles. The table at the end maps each symptom to its cause.',
     blocks: [
-      { t: 'h2', x: 'Why HDMI limits 4K at all' },
+      { t: 'h2', x: 'Why 4K IPTV HDMI settings matter at all' },
       { t: 'p', x: 'HDMI 2.0 carries up to 18 Gbps, enough for 4K at 60 frames per second in 8-bit colour, and for 4K HDR at 60 frames in the lighter colour format that streaming uses. HDMI 1.4 carries 4K only at 30 frames. Much IPTV runs at 24, 25 or 30 frames, but sport often runs at 50 or 60, and that is where an old cable or port shows up.' },
       { t: 'p', x: 'Two things must therefore agree: every link in the chain has to carry 18 Gbps, and the TV input has to be switched into the mode that accepts it. The box, the cable, the receiver and the TV input all count.' },
       { t: 'h2', x: 'The cable' },
@@ -180,7 +180,7 @@ export const posts = [
           { q: 'Can a long cable cause a soft picture?', a: 'It usually causes sparkles or dropouts, not softness. Softness points more to the label, the decoder or motion smoothing; see the [seven checks](/blog/iptv-blurry-on-4k-tv/).' },
         ],
       },
-      { t: 'p', x: 'With the cable and input mode fixed, run the [settings card for your device](/setup/) and compare a 4K and an FHD channel. The [channel page](/channels/) explains the labels you will see.' },
+      { t: 'p', x: 'With your 4K IPTV HDMI settings fixed, run the [settings card for your device](/setup/) and compare a 4K and an FHD channel. The [channel page](/channels/) explains the labels you will see.' },
     ],
   },
 ];

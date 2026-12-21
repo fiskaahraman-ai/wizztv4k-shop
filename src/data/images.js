@@ -11,6 +11,6 @@ export const images = [
 ];
 
 export const imageAlt = {
-  glowroom: 'A dark living room with a flat TV glowing orange above a coffee table',
+  glowroom: 'A dark living room with a large flat TV glowing orange, the kind of screen a 4K IPTV subscription is meant for',
   rack: 'Close view of an AV receiver, a disc player and a centre speaker on a low media unit',
 };

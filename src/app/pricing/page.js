@@ -44,7 +44,7 @@ export default function PricingPage() {
       </Section>
       <Section alt>
         <div className="wz-prose wz-narrow">
-          <h2>What a month costs on each plan</h2>
+          <h2>What a month costs on each of the IPTV subscription plans</h2>
           <p>The same prices as a monthly figure, so plan length and screen count can be compared without a calculator.</p>
           <Table caption="Monthly equivalent in US dollars" head={['Plan', '1 screen', '2 screens', '3 screens']} rows={perMonthRows} />
           <h2>What your line needs for each screen count</h2>
@@ -53,14 +53,14 @@ export default function PricingPage() {
           <p>{rich('Test the real speed on the TV itself, as shown in [the 4K against 1080p guide](/blog/4k-vs-1080p-iptv/).')}</p>
           <h2>Before you order</h2>
           <ul className="wz-list">
-            <li>{rich('Not sure the lineup suits you? [Test it free on WhatsApp](/free-trial/) and judge the picture on your own screen.')}</li>
-            <li>{rich('Check that [your TV or box is supported](/devices/), then follow the [setup guide for your device](/setup/).')}</li>
-            <li>{rich('See [what the labels 4K, FHD and HD mean](/channels/) so you know what each channel will give you.')}</li>
-            <li>{rich('Know what you get: [what is in every plan](/features/).')}</li>
+            <li>{rich('Not sure the lineup suits you? [Ask for an IPTV free trial on WhatsApp](/free-trial/) and judge the picture on your own screen.')}</li>
+            <li>{rich('Check that [your TV or box is among the IPTV supported devices](/devices/), then follow the [IPTV setup guide for your device](/setup/).')}</li>
+            <li>{rich('See [what the labels on 4K IPTV channels mean](/channels/) so you know what each channel will give you.')}</li>
+            <li>{rich('Know what you get: [what IPTV features every plan includes](/features/).')}</li>
           </ul>
           <h2>Refunds</h2>
-          <p>{rich('Each plan carries five days of refund cover for faults that stay unresolved. How to claim it is written in the [refund policy](/refund-policy/), and payment and screen questions sit in the [FAQ](/faq/).')}</p>
-          <p>{rich('Do you sell to clients of your own? Read about [reseller credits](/reseller/), or go back to [WizzTV](/).')}</p>
+          <p>{rich('Each plan carries five days of refund cover for faults that stay unresolved. How to claim it is written in the [refund policy](/refund-policy/), and payment and screen questions sit in the [IPTV FAQ on payments](/faq/).')}</p>
+          <p>{rich('Do you sell to clients of your own? Read about [IPTV reseller program credits](/reseller/). Otherwise pick one of the IPTV subscription plans above, or read about the [4K IPTV subscription from WizzTV](/).')}</p>
         </div>
       </Section>
       <CtaBand

@@ -17,18 +17,18 @@ import { plain, rich } from '@/lib/rich';
 export const metadata = buildMetadata(meta.home);
 
 const faq = [
-  { q: 'What does 4K mean on WizzTV, and is every channel 4K?', a: 'No. Every stream carries a label: 4K, FHD or HD. 4K means a 3840 x 2160 source, FHD is 1920 x 1080 and HD is 1280 x 720. [Reading the labels on the channels page](/channels/) shows what each one needs from your screen and your line.' },
-  { q: 'What does a WizzTV plan cost?', a: 'Priced for one screen, a plan is $35 over 3 months, $49 over 6 or $69 over 12, which makes the 12-month term $5.75 a month. [All plans and screen counts](/pricing/) sit on one page, and 4K is included in every one.' },
-  { q: 'Why does my 4K TV show a soft picture on IPTV?', a: 'Usually the player, not the stream: software decoding, a TV motion setting, or the channel itself being FHD. The [seven-check fix list for a blurry picture](/blog/iptv-blurry-on-4k-tv/) takes about fifteen minutes.' },
-  { q: 'Can I test it before I pay?', a: 'Yes. Ask for a free trial on WhatsApp with your device name and you receive a login. The [free trial page](/free-trial/) lists what to look at on your own screen.' },
+  { q: 'What does 4K mean on WizzTV, and is every channel 4K?', a: 'No. Every stream carries a label: 4K, FHD or HD. 4K means a 3840 x 2160 source, FHD is 1920 x 1080 and HD is 1280 x 720. [Reading the labels on 4K IPTV channels](/channels/) shows what each one needs from your screen and your line.' },
+  { q: 'What does a WizzTV plan cost?', a: 'Priced for one screen, a plan is $35 over 3 months, $49 over 6 or $69 over 12, which makes the 12-month term $5.75 a month. [All IPTV subscription plans and screen counts](/pricing/) sit on one page, and 4K is included in every one.' },
+  { q: 'Why does my 4K TV show a soft picture on IPTV?', a: 'Usually the player, not the stream: software decoding, a TV motion setting, or the channel itself being FHD. The [seven-check fix list for IPTV blurry on a 4K TV](/blog/iptv-blurry-on-4k-tv/) takes about fifteen minutes.' },
+  { q: 'Can I test it before I pay?', a: 'Yes. Ask for a free trial on WhatsApp with your device name and you receive a login. The [IPTV free trial page](/free-trial/) lists what to look at on your own screen.' },
   { q: 'Is it WizzTV or Wizz TV?', a: 'We write WizzTV. People who type Wizz TV or wizztv4k reach this site, wizztv4k.shop, too.' },
-  { q: 'What if the picture or login fails after I buy?', a: 'Write to support on WhatsApp whenever it happens. Faults that stay unresolved are covered by the five-day refund, and the [fault table](/support/) lists the usual suspects.' },
+  { q: 'What if the picture or login fails after I buy?', a: 'Write to support on WhatsApp whenever it happens. Faults that stay unresolved are covered by the five-day refund, and the [fault table for IPTV not working](/support/) lists the usual suspects.' },
 ];
 
 const steps = [
   { title: 'Pick a term and a screen count', body: 'Decide on 3, 6 or 12 months and on one, two or three screens, then send the order through WhatsApp. 4K comes with every plan.' },
   { title: 'Receive your login', body: 'You get a server URL, a username and a password, an M3U link, or a portal address for a MAG box.' },
-  { title: 'Install a player', body: 'Use the store of your device and follow the [device guide for your screen](/setup/), which names every menu.' },
+  { title: 'Install a player', body: 'Use the store of your device and follow the [IPTV setup guide for your screen](/setup/), which names every menu.' },
   { title: 'Set the picture once', body: 'Open the settings card above, choose your device, and change the five settings it lists. It takes a few minutes and you keep the result.' },
 ];
 
@@ -75,7 +75,7 @@ export default function Home() {
             <p className="wz-hero-lead">
               WizzTV is a 4K IPTV subscription where every stream is labelled 4K, FHD or HD before you play it.
               You get 40,000+ live channels and 200,000+ movies and series, from $5.75 a month on the 12-month plan.
-              Read <Link href="/channels/">how the quality labels work</Link>, or jump to the <a href="#settings">settings card that keeps a big picture sharp</a>.
+              Read <Link href="/channels/">how the labels on 4K IPTV channels work</Link>, or jump to the <a href="#settings">settings card that keeps a big picture sharp</a>.
             </p>
             <div className="wz-hero-actions">
               <Link className="wz-btn" href="/pricing/">See the 4K plans</Link>
@@ -99,7 +99,7 @@ export default function Home() {
         />
         <PricingCards idPrefix="home-plans" />
         <p className="wz-plan-foot">
-          {rich('Two screens cost twice the one-screen price minus 10%, three cost three times. The [plan page with a per-month table](/pricing/) shows every figure, and [what each plan includes](/features/) lists the rest.')}
+          {rich('Two screens cost twice the one-screen price minus 10%, three cost three times. The [IPTV subscription plans with a per-month table](/pricing/) show every figure, and [what IPTV features each plan includes](/features/) lists the rest.')}
         </p>
       </Section>
 
@@ -110,7 +110,7 @@ export default function Home() {
         />
         <SettingsCard compact />
         <p className="wz-after-cards">
-          {rich('The [complete card and the setup guide for your device](/setup/) go further, and [why a 4K TV looks blurry](/blog/iptv-blurry-on-4k-tv/) explains the causes.')}
+          {rich('The [complete IPTV setup guide for your device](/setup/) goes further, and [why IPTV looks blurry on a 4K TV](/blog/iptv-blurry-on-4k-tv/) explains the causes.')}
         </p>
       </Section>
 
@@ -125,7 +125,7 @@ export default function Home() {
           rows={labels}
         />
         <p>
-          {rich('Not every channel is 4K, and we do not pretend it is: the [channels page](/channels/) explains where each label tends to appear. A [4K against 1080p comparison by seat distance](/blog/4k-vs-1080p-iptv/) tells you whether a 4K label matters in your room.')}
+          {rich('Not every channel is 4K, and we do not pretend it is: a 4K IPTV subscription is only as honest as its labels, and the [channels page](/channels/) explains where each label tends to appear. A [4K against 1080p comparison by seat distance](/blog/4k-vs-1080p-iptv/) tells you whether a 4K label matters in your room.')}
         </p>
       </Section>
 
@@ -155,7 +155,7 @@ export default function Home() {
         />
         <Steps items={steps} />
         <p className="wz-after-cards">
-          {rich('Look up your screen in the [supported device list](/devices/) first, or [request a trial login on WhatsApp](wa:trial) and judge the picture before paying.')}
+          {rich('Look up your screen in the [list of devices that work with IPTV](/devices/) first, or [request a trial login on WhatsApp](wa:trial) and judge the picture before paying.')}
         </p>
       </Section>
 
@@ -199,7 +199,7 @@ export default function Home() {
 
       <CtaBand
         title="Judge it on your own screen first"
-        text="Ask for a free trial on WhatsApp, read [who is behind WizzTV](/about/), or see how [reseller credit packages](/reseller/) work. For a fault, the [fix table for a failing stream](/support/) comes first."
+        text="Ask for a free trial on WhatsApp and test the 4K IPTV subscription on your own screen, read [who is behind WizzTV](/about/), or see how [IPTV reseller program credit packages](/reseller/) work. For a fault, the [IPTV not working fault table](/support/) comes first."
         waText={wa.trial}
         waLabel="Test it on my screen"
       />

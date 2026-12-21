@@ -3,27 +3,27 @@
 export const meta = {
   home: {
     path: '/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: 4K IPTV Subscription With Honest Quality Labels',
     description: 'WizzTV is a 4K IPTV subscription that labels each stream 4K, FHD or HD, from $5.75 a month: 40,000+ channels, 200,000+ VOD and a settings card for your TV.',
   },
   pricing: {
     path: '/pricing/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: IPTV Subscription Plans From $5.75 a Month in 4K',
-    description: 'WizzTV IPTV subscription plans: $35 for 3 months, $49 for 6 or $69 for 12 on one screen, 4K in every plan. A second screen is 10% off: $63, $88.20 or $124.20.',
+    description: 'WizzTV IPTV subscription plans: $35 for 3 months, $49 for 6 or $69 for 12 on one screen, 4K in every plan. A second screen costs twice that, less 10%.',
   },
   channels: {
     path: '/channels/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: 4K IPTV Channels, Labelled 4K, FHD or HD',
     description: 'WizzTV lists 4K IPTV channels among 40,000+ live channels and 200,000+ VOD titles, each labelled 4K, FHD or HD so you know what a big screen gets.',
   },
   features: {
     path: '/features/',
-    updated: '2026-12-20',
-    title: 'WizzTV: IPTV Features in Every Plan, From EPG to 4K',
-    description: 'WizzTV lists the IPTV features of every plan: 4K and FHD streams, a TV guide, Xtream and M3U logins, 99.9% uptime, 24/7 WhatsApp help and a 5-day refund.',
+    updated: '2026-12-21',
+    title: 'WizzTV: IPTV Features Explained, From 99.9% Uptime to EPG',
+    description: 'WizzTV explains each of its IPTV features by what it changes on screen: 4K and FHD labels, the TV guide, two login types, 99.9% uptime and a 5-day refund.',
   },
   devices: {
     path: '/devices/',
@@ -39,19 +39,19 @@ export const meta = {
   },
   freeTrial: {
     path: '/free-trial/',
-    updated: '2026-12-20',
-    title: 'WizzTV: IPTV Free Trial to Test 4K on Your Own Screen',
+    updated: '2026-12-21',
+    title: 'WizzTV: IPTV Free Trial With a Pass Mark for Each 4K Test',
     description: 'WizzTV gives you an IPTV free trial on request through WhatsApp. Check the 4K labels, the picture on your own screen and the guide with a short test list.',
   },
   reseller: {
     path: '/reseller/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: IPTV Reseller Program, Credits From $399',
-    description: 'WizzTV runs an IPTV reseller program with credit packages of 120 to 600 credits, from $399 to $1,999. One credit equals one month on one client connection.',
+    description: 'WizzTV sells its IPTV reseller program as credit packs: 120 to 600 credits for $399 to $1,999, each credit covering one month of one client connection.',
   },
   support: {
     path: '/support/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: IPTV Not Working? Fix Blur, Black Screen, Login',
     description: 'WizzTV support for IPTV not working: a symptom, cause and fix table for a soft picture, black screen, login error and buffering, plus WhatsApp help.',
   },
@@ -75,7 +75,7 @@ export const meta = {
   },
   blog: {
     path: '/blog/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: 4K IPTV Guides on Blur, Resolution and HDMI',
     description: 'WizzTV blog with three 4K IPTV guides: why a 4K TV shows a soft picture, whether 4K beats 1080p on your screen, and the HDMI settings that allow full 4K.',
   },
@@ -115,7 +115,7 @@ export const guideMeta = {
     description: 'WizzTV shows IPTV Firestick setup for 4K: install a player, add your login, then set Match Original Frame Rate and hardware decoding, with a fix per step.',
   },
   'android-tv': {
-    title: 'WizzTV: IPTV Android TV Setup, Google TV and Shield',
+    title: 'WizzTV: IPTV Android TV Setup, 2160p and Frame Rate Match',
     description: 'WizzTV shows IPTV Android TV setup, from Google Play to frame rate matching: pick a player, add your login, switch on frame rate matching, fix softness.',
   },
   'samsung-tv': {
@@ -147,7 +147,7 @@ export const guideMeta = {
     description: 'WizzTV shows IPTV Google TV Streamer setup: install a player from Google Play, add your Xtream login, then switch on Match content for 4K frames and HDR.',
   },
   'iphone-ipad': {
-    title: 'WizzTV: IPTV iPhone and iPad Setup, With AirPlay to 4K',
+    title: 'WizzTV: IPTV iPhone and iPad Setup, AirPlay and 25 Mbps',
     description: 'WizzTV shows IPTV iPhone and iPad setup: install a player, sign in with Xtream, then send the stream to a TV with AirPlay or an Apple TV 4K for clean 4K.',
   },
 };

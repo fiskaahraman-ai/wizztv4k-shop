@@ -48,8 +48,8 @@ export default function BlogIndex() {
         </div>
       </Section>
       <CtaBand
-        title="A picture problem the guides do not cover?"
-        text="Send the device and the channel label on WhatsApp, or open the settings card."
+        title="Need more than these 4K IPTV guides?"
+        text="If none of the 4K IPTV guides fits your picture problem, send the device and the channel label on WhatsApp, or open the settings card."
         waText="Hello WizzTV, I have a question about my picture: "
         waLabel="Ask the support team"
         href="/setup/"
