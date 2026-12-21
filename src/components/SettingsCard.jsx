@@ -38,6 +38,30 @@ const devices = {
     output: 'Set the picture mode to Cinema or Filmmaker Mode, and set TruMotion to Off or a low User setting.',
     frames: 'Keep the player on automatic frame rate. Turn on HDMI Ultra HD Deep Colour only for an external box on an HDMI input.',
   },
+  mag: {
+    label: 'MAG box (4K model)',
+    decoder: 'A MAG box decodes video in hardware and has no decoder switch. Use a 4K model such as the 524w3 or 544w3, with current firmware.',
+    output: 'SET, System settings, Video: output mode 2160p at 50 or 60 Hz. Many boxes start at 1080p.',
+    frames: 'Switch on automatic frame rate or HDMI refresh matching in the Video menu if your firmware lists it.',
+  },
+  shield: {
+    label: 'Nvidia Shield TV',
+    decoder: 'Choose hardware decoding in the player. The Shield decodes HEVC in hardware, so software decoding is for one problem channel only.',
+    output: 'Settings, Device Preferences, Display and Sound, Resolution: 2160p at 60 Hz or Auto. Set AI upscaling to Off while you judge a 4K channel.',
+    frames: 'Advanced display settings, Match content frame rate: On, so 24 frame films are not converted to 60.',
+  },
+  streamer: {
+    label: 'Google TV Streamer or Chromecast 4K',
+    decoder: 'Choose hardware decoding in the player and keep software decoding for one problem channel.',
+    output: 'Settings, Display and Sound, Resolution: 4K 2160p or Auto. Set the TV input to its HDR mode for Dolby Vision or HDR10.',
+    frames: 'Advanced display settings: switch on the Match content options for frame rate and dynamic range where your version lists them.',
+  },
+  iphone: {
+    label: 'iPhone or iPad, sending to a TV',
+    decoder: 'The phone decodes in hardware. Pick a player that lists HEVC support and leave its decoder on automatic.',
+    output: 'Use the AirPlay button inside the player rather than screen mirroring, which follows the phone resolution and is usually capped at 1080p.',
+    frames: 'On the Apple TV 4K that receives the stream, switch on Match Frame Rate and Match Dynamic Range in Video and Audio.',
+  },
   windows: {
     label: 'Windows PC on a TV or projector',
     decoder: 'In the player enable hardware decoding (D3D11 or DXVA). Keep your graphics driver current.',

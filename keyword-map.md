@@ -9,11 +9,15 @@
 | /devices/ | iptv supported devices | firestick 4k iptv, apple tv iptv, samsung lg iptv, mag box | compare | device lists skip the 4K limit of each device |
 | /setup/ | iptv setup guide | iptv 4k settings, iptv player settings, match frame rate, hardware decoding | set up | guides stop at login and never cover picture settings |
 | /setup/iptv-firestick/ | iptv firestick setup | firestick 4k iptv, downloader, match original frame rate | set up | old Downloader-only steps, no frame rate or decoder settings |
-| /setup/iptv-android-tv/ | iptv android tv setup | google tv iptv, shield iptv, match content frame rate | set up | no frame rate matching advice |
+| /setup/iptv-android-tv/ | iptv android tv setup | generic android tv boxes, match content frame rate | set up | no frame rate matching advice |
 | /setup/iptv-samsung-tv/ | iptv samsung tv setup | tizen iptv, auto motion plus, movie mode | set up | no picture mode advice, smeared sport blamed on the stream |
 | /setup/iptv-lg-tv/ | iptv lg tv setup | webos iptv, trumotion, cinema mode | set up | no TruMotion advice |
 | /setup/iptv-apple-tv/ | iptv apple tv setup | tvos iptv, match content, apple tv 4k iptv | set up | skips Match Content |
 | /setup/iptv-windows-pc/ | iptv windows pc setup | vlc iptv, hardware decoding, 4k pc iptv | set up | VLC steps without decoder or HDR settings |
+| /setup/iptv-mag-box/ | iptv mag box setup | mag 524w3 iptv, mag portal url, mag mac address, 2160p output | set up | portal pages stop at the URL and never say which MAG models do 4K or how to set the output |
+| /setup/iptv-nvidia-shield/ | iptv nvidia shield setup | shield tv pro iptv, ai upscaling iptv, match content frame rate shield | set up | Shield guides skip AI upscaling and Dolby Vision settings that change a 4K picture |
+| /setup/iptv-google-tv-streamer/ | iptv google tv streamer setup | chromecast with google tv iptv, google tv match content, 4k hdr iptv | set up | Chromecast guides ignore the 8 GB storage limit and the HD model that stops at 1080p |
+| /setup/iptv-iphone-ipad/ | iptv iphone and ipad setup | iptv ios setup, airplay iptv, iptv ipad app | set up | phone guides stop at the app and say nothing about AirPlay, mirroring limits or mobile data use |
 | /free-trial/ | iptv free trial | iptv trial test list, test iptv 4k | compare | trial pages give no list of what to test |
 | /reseller/ | iptv reseller program | iptv reseller credits, reseller panel | buy | thin pages with no questions to settle |
 | /support/ | iptv not working | iptv black screen, iptv login error, iptv buffering fix | fix | one-line fixes with no symptom table |

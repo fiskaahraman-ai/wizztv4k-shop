@@ -32,6 +32,7 @@ async function heroSet(im) {
     desk = await sharp({ create: { width: d.cut.width + d.extendLeft, height: d.cut.height, channels: 3, background: '#0D0F12' } })
       .composite([{ input: left, left: 0, top: 0 }, { input: desk, left: d.extendLeft, top: 0 }]).png().toBuffer();
   }
+  if (d.padLeft) desk = await sharp(desk).extend({ left: d.padLeft, background: '#0D0F12' }).png().toBuffer();
   const dm = await sharp(desk).metadata();
   entry.widths = d.widths.filter((w) => w <= dm.width);
   for (const w of entry.widths) await encode(desk, im.name, w, Math.round((w * dm.height) / dm.width));
@@ -90,7 +91,7 @@ const wrap = (text, max) => {
   if (line.trim()) lines.push(line.trim());
   return lines.slice(0, 4);
 };
-const hero = path.join(srcDir, 'cinema.jpg');
+const hero = path.join(srcDir, 'dimroom.jpg');
 let n = 0;
 for (const p of pages) {
   const slug = p.path === '/' ? 'home' : p.path.replace(/^\/|\/$/g, '').replace(/\//g, '-');
@@ -98,7 +99,7 @@ for (const p of pages) {
   const lines = wrap(title, 24);
   const offset = (n++ * 211) % 2000;
   const bg = await sharp(hero)
-    .extract({ left: offset, top: 300, width: 3800, height: 1995 })
+    .extract({ left: 0, top: 900 + (offset % 400), width: 3024, height: 1587 })
     .resize(1200, 630)
     .modulate({ brightness: 0.55, saturation: 0.8 })
     .toBuffer();

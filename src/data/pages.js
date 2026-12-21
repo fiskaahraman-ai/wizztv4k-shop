@@ -9,6 +9,10 @@ const guideLink = {
   'lg-tv': 'LG webOS steps',
   'apple-tv': 'Apple TV steps',
   'windows-pc': 'Windows PC steps',
+  'mag-box': 'MAG box steps',
+  'nvidia-shield': 'Nvidia Shield steps',
+  'google-tv-streamer': 'Google TV Streamer steps',
+  'iphone-ipad': 'iPhone and iPad steps',
 };
 const guideRow = (g) => `[${guideLink[g.key]}](/setup/iptv-${g.key}/)`;
 
@@ -126,7 +130,7 @@ export const pages = {
           { t: 'h2', x: 'Compatibility table, with the 4K limit of each' },
           {
             t: 'table',
-            caption: 'Six devices with guides: where the player comes from, the login and the 4K limit',
+            caption: 'Ten devices with guides: where the player comes from, the login and the 4K limit',
             head: ['Device', 'Where you find a player', 'Login used', '4K limit', 'Steps'],
             rows: guides.map((g) => [
               g.device,
@@ -139,12 +143,16 @@ export const pages = {
                 'lg-tv': '4K when the panel is 4K; set by the TV',
                 'apple-tv': '4K on Apple TV 4K; Apple TV HD is Full HD',
                 'windows-pc': '4K with a capable graphics chip and a 4K display',
+                'mag-box': '4K on the MAG 524w3 and 544w3; older MAG boxes are Full HD',
+                'nvidia-shield': '4K at 60 Hz on every Shield TV model; AI upscaling on the 2019 models',
+                'google-tv-streamer': '4K with HDR on the Streamer and the Chromecast 4K; the HD Chromecast is 1080p',
+                'iphone-ipad': 'The phone screen is below 4K; send the stream to a 4K TV by AirPlay',
               }[g.key],
               guideRow(g),
             ]),
           },
-          { t: 'h2', x: 'Boxes and phones without their own guide' },
-          { t: 'p', x: 'MAG boxes use a portal address instead of an app and play Full HD well. Phones and tablets from the App Store and Google Play run the same players as the TV versions, and a phone screen rarely needs more than the FHD label. A Mac plays an M3U link in VLC the way a Windows PC does.' },
+          { t: 'h2', x: 'Devices that still have no guide' },
+          { t: 'p', x: 'Android phones and tablets from Google Play run the same players as the TV versions, and a phone screen rarely needs more than the FHD label; Apple phones and tablets have their [own guide](/setup/iptv-iphone-ipad/), and a [MAG box](/setup/iptv-mag-box/) uses a portal address instead of an app. A Mac plays an M3U link in VLC the way a Windows PC does.' },
           { t: 'h2', x: 'A TV with no player app' },
           { t: 'p', x: 'An older smart TV or a monitor with no store is not a dead end. A Fire TV Stick 4K or an Android TV box on an HDMI port turns almost any 4K screen into a supported device, and it usually looks better than the TV\'s own app. Game consoles and cable-company boxes are the ones that usually cannot run a player.' },
           { t: 'p', x: 'Not on the list? Send the exact model on WhatsApp before you buy. We say yes or no, and the 5-day refund window for unresolved technical problems applies to every plan. The [setup hub](/setup/) lists what to have ready, and the [4K against 1080p guide](/blog/4k-vs-1080p-iptv/) tells you whether a stick is worth buying for a smaller screen.' },
@@ -165,7 +173,7 @@ export const pages = {
           { t: 'h2', x: 'Pick your device' },
           {
             t: 'cards',
-            cols: 3,
+            cols: 2,
             items: guides.map((g) => ({
               icon: 'tv',
               title: g.device,
@@ -174,7 +182,7 @@ export const pages = {
               linkText: guideLink[g.key],
             })),
           },
-          { t: 'p', x: 'A device that is not here, such as a MAG box or a phone, follows the same four parts: a player, a login type, your details and a first load. The [devices page](/devices/) says which login each one uses.' },
+          { t: 'p', x: 'A device that is not here, such as an Android phone or a Formuler box, follows the same four parts: a player, a login type, your details and a first load. The [devices page](/devices/) says which login each one uses.' },
         ],
       },
       {
@@ -319,7 +327,7 @@ export const pages = {
             { q: 'Can I try it before I pay?', a: 'Yes. A free trial is available on request through WhatsApp. See [what to test in the trial](/free-trial/).' },
             { q: 'How many screens can watch at once?', a: 'Your plan sets it at 1, 2 or 3 screens playing in the same moment. What counts is simultaneous playback, not how many devices have the app installed.' },
             { q: 'What speed does 4K need?', a: 'As a rule of thumb about 25 Mbps of real speed per 4K stream, measured on the TV itself. The [speed table by screen count](/pricing/) shows two and three screens too.' },
-            { q: 'Which devices work?', a: 'Fire TV sticks and cubes, Android TV and Google TV, Samsung and LG sets, Apple TV, MAG boxes, phones and tablets, Windows and Mac. Which of them can reach 4K is in the [device list](/devices/).' },
+            { q: 'Which devices work?', a: 'Fire TV sticks and cubes, Android TV and Google TV, the [Nvidia Shield](/setup/iptv-nvidia-shield/), the [Google TV Streamer](/setup/iptv-google-tv-streamer/), [MAG boxes](/setup/iptv-mag-box/), Samsung and LG sets, Apple TV, [iPhone and iPad](/setup/iptv-iphone-ipad/), Windows and Mac. Which of them can reach 4K is in the [device list](/devices/).' },
             { q: 'Do I need a special box?', a: 'No. A device with a player app is enough. A TV without an app store can use a Fire TV Stick 4K or an Android box on its HDMI port.' },
             { q: 'What is the difference between Xtream Codes and M3U?', a: 'Xtream Codes means a server address, a username and a password, from which the app builds lists and guide on its own. M3U is a single playlist link. Prefer Xtream when the player offers a choice.' },
             { q: 'What is the refund policy?', a: 'A 5-day refund window covers technical problems we cannot resolve. Details are on the [refund policy](/refund-policy/) page.' },

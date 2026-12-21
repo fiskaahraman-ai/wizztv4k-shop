@@ -53,7 +53,7 @@ const speeds = [
 ];
 
 export default function Home() {
-  preloadHero('cinema');
+  preloadHero('glowroom');
   const data = graph(
     organization(),
     website(),
@@ -67,7 +67,7 @@ export default function Home() {
 
       <section className="wz-hero">
         <div className="wz-hero-img">
-          <Img name="cinema" alt={imageAlt.cinema} sizes="100vw" priority />
+          <Img name="glowroom" alt={imageAlt.glowroom} sizes="100vw" priority />
         </div>
         <div className="wz-wrap wz-hero-inner">
           <div className="wz-hero-copy">

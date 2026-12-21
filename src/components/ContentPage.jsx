@@ -14,7 +14,7 @@ export default function ContentPage({ page }) {
   const data = graph(
     organization(),
     website(),
-    webpage({ path: m.path, title: m.title, description: m.description }),
+    webpage({ path: m.path, title: m.title, description: m.description, updated: m.updated }),
     breadcrumb(page.crumbs),
     faqItems && faqPage(faqItems),
   );

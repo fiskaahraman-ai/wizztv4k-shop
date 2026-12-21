@@ -48,7 +48,7 @@ export const website = () => ({
   inLanguage: 'en',
 });
 
-export const webpage = ({ path, title, description }, type = 'WebPage') => ({
+export const webpage = ({ path, title, description, updated }, type = 'WebPage') => ({
   '@type': type,
   '@id': `${site.url}${path}#webpage`,
   url: site.url + path,
@@ -56,7 +56,7 @@ export const webpage = ({ path, title, description }, type = 'WebPage') => ({
   description,
   isPartOf: { '@id': SITE_ID },
   inLanguage: 'en',
-  dateModified: site.updated,
+  dateModified: updated || site.updated,
 });
 
 export const breadcrumb = (crumbs) => ({

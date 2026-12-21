@@ -27,15 +27,15 @@ export const meta = {
   },
   devices: {
     path: '/devices/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: IPTV Supported Devices and Their 4K Limits',
-    description: 'WizzTV shows which IPTV supported devices play 4K and which stop at Full HD: Fire TV, Android TV, Apple TV, Samsung, LG and PC, each with its login and guide.',
+    description: 'WizzTV shows which IPTV supported devices play 4K and which stop at Full HD, from Fire TV, Shield and MAG to Apple TV, Samsung, LG, iPhone and PC.',
   },
   setup: {
     path: '/setup/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: IPTV Setup Guide With the Settings for 4K',
-    description: 'WizzTV has an IPTV setup guide for six devices plus a 4K settings card: pick your device and connection, then change the five settings that keep 4K sharp.',
+    description: 'WizzTV has an IPTV setup guide for ten devices plus a 4K settings card: pick your device and connection, then change the five settings that keep 4K sharp.',
   },
   freeTrial: {
     path: '/free-trial/',
@@ -57,7 +57,7 @@ export const meta = {
   },
   faq: {
     path: '/faq/',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     title: 'WizzTV: IPTV FAQ on 4K, Screens, Trials and Refunds',
     description: 'WizzTV IPTV FAQ: what 4K means here, prices from $35, screens per plan, the trial, devices and the 5-day refund, answered plainly with links to the detail.',
   },
@@ -133,5 +133,21 @@ export const guideMeta = {
   'windows-pc': {
     title: 'WizzTV: IPTV Windows PC Setup, Hardware Decoding for 4K',
     description: 'WizzTV shows IPTV Windows PC setup: open the M3U link or add Xtream details in a player, turn on hardware decoding and set 3840 x 2160 for a sharp 4K picture.',
+  },
+  'mag-box': {
+    title: 'WizzTV: IPTV MAG Box Setup, Portal and 4K Output Mode',
+    description: 'WizzTV shows IPTV MAG box setup: send us the MAC address, type the portal URL into the system menu, then set 2160p output on a 4K MAG model.',
+  },
+  'nvidia-shield': {
+    title: 'WizzTV: IPTV Nvidia Shield Setup, AI Upscaling and 4K',
+    description: 'WizzTV shows IPTV Nvidia Shield setup: install a player from Google Play, add your Xtream login, then set 2160p, frame rate matching and AI upscaling.',
+  },
+  'google-tv-streamer': {
+    title: 'WizzTV: IPTV Google TV Streamer Setup for 4K and HDR',
+    description: 'WizzTV shows IPTV Google TV Streamer setup: install a player from Google Play, add your Xtream login, then switch on Match content for 4K frames and HDR.',
+  },
+  'iphone-ipad': {
+    title: 'WizzTV: IPTV iPhone and iPad Setup, With AirPlay to 4K',
+    description: 'WizzTV shows IPTV iPhone and iPad setup: install a player, sign in with Xtream, then send the stream to a TV with AirPlay or an Apple TV 4K for clean 4K.',
   },
 };

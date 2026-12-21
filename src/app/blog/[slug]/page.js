@@ -29,7 +29,7 @@ export default async function Post({ params }) {
   const data = graph(
     organization(),
     website(),
-    webpage({ path, title: p.title, description: p.description }, 'WebPage'),
+    webpage({ path, title: p.title, description: p.description, updated: p.updated }, 'WebPage'),
     breadcrumb(crumbs),
     blogPosting(p, path),
   );

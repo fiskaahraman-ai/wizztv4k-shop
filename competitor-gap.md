@@ -40,3 +40,37 @@ Queries checked: "4k iptv subscription", "iptv blurry on 4k tv fix", "wizz tv ip
 
 ## 3 blog topics
 1. IPTV blurry on 4K TV: seven checks. 2. 4K vs 1080p IPTV by seat distance. 3. 4K IPTV HDMI settings.
+
+## Dec 21 2026: gap check per blog post (owner's rule: lengthen only where a real gap exists)
+Method: web search for each post's focus query, the top results of the listing read as summaries, plus the pages that opened (Apple support 102339, Netflix help 306). Sony support pages and RTINGS returned 403 or no article text, so their points come from the search digest only and were used only where an opened page confirms them.
+
+### /blog/iptv-blurry-on-4k-tv/ (iptv blurry on 4k tv)
+| Competitor URL | Point they cover that we did not | Added |
+|---|---|---|
+| cheapiptv4k.pages.dev/blog/fix-iptv-poor-video-quality and similar vendor blogs | provider labels 4K but sends an upscaled or low-bitrate stream: how to confirm | yes: read the real resolution and bitrate in VLC (Codec Information, Statistics) |
+| the same vendor blogs and support.omadanetworks.com/sa/document/109927/ | test the same stream on another device to separate device from provider | yes: second-screen test |
+| support.omadanetworks.com/sa/document/109927/ | line stability matters more than a single speed figure | yes: three runs over ten minutes (the UDP packet-loss point is about multicast IPTV, not ours, so not used) |
+| sony.ca support article 00026355 (digest only) | Sharpness control, not only picture mode | yes: Sharpness at default or lower |
+| vendor blogs | update the player, clear the cache | yes, one clause in check 7 |
+| vendor blogs | raise the player buffer to 5-10 s | no: it treats buffering, not blur; the settings card already carries the buffer advice |
+
+### /blog/4k-vs-1080p-iptv/ (4k vs 1080p iptv)
+| Competitor URL | Point | Added |
+|---|---|---|
+| engadget.com/2242760/why-1080p-movies-look-better-on-4k-screen/ (digest) | bitrate matters as much as resolution: a starved 4K can look worse than a well fed 1080p | yes, one paragraph with the link to the VLC bitrate check |
+| help.netflix.com/en/node/306 (opened) | neutral benchmark: 15 Mbps for 4K, 5 Mbps for 1080p | yes: stated next to our higher planning figures with the reason |
+| rtings.com/tv/learn/4k-vs-1080p | native 4K sharper than upscaled 1080p | no: page text could not be read; our seat-distance table already covers the visibility question |
+| iptv.us.com/blog/4k-hdr-streaming-on-iptv and other vendor blogs | 15-25 Mbps and "below 8,000 kbps is not real 4K" | no: vendor figures that contradict each other; not stated as fact |
+
+### /blog/4k-iptv-hdmi-settings/ (4k iptv hdmi settings)
+| Competitor URL | Point | Added |
+|---|---|---|
+| support.apple.com/102339 (opened) | HDMI switch boxes and splitters can break 4K and HDR; remove one to test | yes |
+| support.apple.com/102339 (opened) | at 30 Hz (25 Hz in Europe) HDR needs Match Dynamic Range on | yes, written as 24 to 30 frames |
+| support.apple.com/102339 (opened) | cables marked Compatible Dolby Vision recommended for Apple TV 4K | yes, one sentence |
+| helpguide.sony.net 04-09_02 (digest) | Enhanced format can break picture or sound on an older device: use another input | yes |
+| support.apple.com/102339 | receiver firmware update, enhanced HDMI, connect direct to test | no: already in the post |
+| support.apple.com/102339 | HDR only on some ports (HDMI 2 or 3) | no: already in the post (inputs marked 4K) |
+| support.apple.com/102339 | built-in Check HDMI Connection test, reset video settings | no: marginal, the post already mentions the Apple TV format test |
+
+All three posts had at least one true, useful missing point, so all three changed; each now has updated = 2026-12-21. Growth is under 250 words per post: no padding added.

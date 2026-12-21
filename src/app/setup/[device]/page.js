@@ -20,7 +20,7 @@ export async function generateMetadata({ params }) {
   return buildMetadata({ path: `/setup/iptv-${g.key}/`, ...guideMeta[g.key] });
 }
 
-const dateLabel = new Date(site.updated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const dateLabel = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 export default async function GuidePage({ params }) {
   const { device } = await params;
@@ -31,7 +31,7 @@ export default async function GuidePage({ params }) {
   const data = graph(
     organization(),
     website(),
-    webpage({ path, ...guideMeta[g.key] }),
+    webpage({ path, ...guideMeta[g.key], updated: g.updated }),
     breadcrumb(crumbs),
     howTo({
       name: g.h1,
@@ -42,7 +42,7 @@ export default async function GuidePage({ params }) {
   return (
     <>
       <JsonLd data={data} />
-      <PageHead crumbs={crumbs} h1={g.h1} lead={g.lead} updated={{ iso: site.updated, label: dateLabel }} />
+      <PageHead crumbs={crumbs} h1={g.h1} lead={g.lead} updated={{ iso: g.updated, label: dateLabel(g.updated) }} />
       <Section narrow>
         <h2>What you need before you start</h2>
         <ul className="wz-list">{g.need.map((n, i) => <li key={i}>{rich(n)}</li>)}</ul>
