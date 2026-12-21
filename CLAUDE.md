@@ -1,0 +1,42 @@
+# wizztv4k.shop: new project
+
+- Status: **new project**, built by the domain pipeline (see ../../CLAUDE.md).
+- Brand (domain without extension): **WizzTV**. Write it as a readable brand name (for example "exampleiptv" becomes "Example IPTV") and use exactly that spelling everywhere, and as the <Brand> argument of qa-check.
+- Domain: **wizztv4k.shop**. Canonical URL: **https://www.wizztv4k.shop** (always www, playbook §13).
+- WhatsApp number: **+212753936672** (wa.me link: https://wa.me/212753936672). Never show the number as visible text (QA rule); use it only in WhatsApp links.
+- Number given on 2026-12-20 from numbers.md.
+- Movie & series posters section: **NO, this site has no poster section at all** (about 75% of sites have it, so they don't all look alike).
+- Images: mix freely from the whole pool (C:\pr\aagent atoumiotn\images and all its subfolders, C:\pr\aagent atoumiotn\design-library, the public/ image folders of the projects in C:\pr\aagent atoumiotn\bases and C:\pr\aagent atoumiotn\finished-sites), a mix no other site has; be creative in the design.
+- Channel/player screenshots: a horizontal scrolling strip with smaller images (never a big grid), lightbox on click.
+- Training file: C:\pr\aagent atoumiotn\IPTV-SITE-PLAYBOOK.md
+- Pipeline folder (<PIPELINE_DIR>): C:\pr\aagent atoumiotn
+
+## Main session assignments (Dec 20 2026 run)
+- Language: English (US spelling). Prices: owner's normal list in USD ($35 / $49 / $69 for 1 screen; 2 screens $63 / $88.20 / $124.20; 3 screens $105 / $147 / $207; lowest $5.75/mo), 40,000+ channels, 200,000+ VOD.
+- Brand: research it (owner's sheet: "wizztv", variants wizztv, wizz tv); likely "WizzTV" or "Wizz TV": decide from brand-check + search, record in seo-keywords.md. Trademark check done by the main session (Dec 20): Wizz Air is an airline and the pending WIZZ class 38 mark is a messaging app; no TV product of that name: build. Guard: never mention Wizz Air or the Wizz app, no airplane/travel imagery, no pink/purple Wizz-Air-like colours.
+- Theme: DARK graphite: page #111317, alt section #181B21, text #E9ECEF, main lime #B8E62E (buttons with dark text, thin rules; never as glow), secondary silver #AEB6C2. Fonts: Sora (headings, variable) + Instrument Sans (body).
+- Hero: real Pexels/Unsplash photo (no player capture exists), FULL-WIDTH: a big TV with a vivid, sharp picture in a dark room (no people needed), soft dark gradient from the left, text + 2 buttons LEFT and low, facts row. Different shoot from every hero in hero-used.md. Reserve it at once.
+- Posters: NO (no poster section at all).
+- Creative signature (pick 1-2, note the final choice here): CSS scroll-driven "focus pull" (an image goes from soft to sharp as it scrolls into view, static sharp fallback, off under reduced motion) + View Transitions on the settings-card generator; never on the LCP image.
+- Port: 3102.
+
+## Marketing DNA
+- Audience: owners of big 4K TVs and projectors (55"+ screens, home-cinema corners) who care about picture quality and have been sold "4K" that looked soft.
+- Promise + proof: sharp 4K where the source is 4K, with honest labels and the exact player settings that keep it sharp (proof: quality labels per category on /channels/ (4K / FHD / HD), a speed-to-quality table, the settings card).
+- Enemy: "4K" stickers on blurry, upscaled streams, and default player settings that throw quality away.
+- Levers: specificity (resolutions, Mbps, frame rates), authority (settings guides per device), honesty as a differentiator (what is 4K and what is FHD).
+- Framework: FAB (feature -> advantage -> benefit on screen); secondary: comparison tables.
+- Voice: crisp AV reviewer. Rules: numbers before adjectives; short declarative sentences; explain one technical term per paragraph at most, in plain words; never "insane / crystal-clear / mind-blowing". Example lines: "4K needs about 25 Mbps. Here is how to check yours." "Turn on hardware decoding first; it fixes most soft pictures."
+- Offer framing: 4K included in every plan, best value on 12 months ($5.75 a month).
+- Signature conversion element: 4K settings card: choose device + player app -> the exact settings to change (decoder, buffer, resolution, frame-rate match) as a short card to follow or save, with a WhatsApp button prefilled "send me the 4K settings for <device>". On home (teaser) and /features/ or /setup/ (full).
+- CTA style: confident and technical: "Get my 4K settings", "See the 4K plans", "Check my speed"; one primary per section.
+- Content angle: picture quality (4K vs FHD, bandwidth, player settings, TV settings).
+- Visual mood: dark graphite cinema, lime accents, Sora + Instrument Sans, big-TV-in-a-dark-room photo.
+- Snippet flavour: quality-led ("4K IPTV with honest quality labels", "the settings that keep 4K sharp") with the price or the 4K number.
+
+## Builder decisions (Dec 20 2026)
+- Main brand spelling: WizzTV. Brand variants: Wizz TV, wizztv, wizztv4k, wizz tv iptv (schema alternateName, one FAQ, About sentence only).
+- Class prefix: wz-. Theme dark graphite, lime. Hero: Pexels 13348768 (home cinema wall, graded), text left and low.
+- Creative signature (final): (1) CSS scroll-driven focus pull on the AV-rack image (soft to sharp, sharp static fallback, off under reduced motion, never the LCP image); (2) React ViewTransition on the 4K settings card (card content cross-fades when device/connection changes).
+- Signature element: 4K settings card on home (teaser) and /setup/ (full), WhatsApp prefilled.
+- Guides built: Firestick, Android TV, Samsung, LG, Apple TV, Windows PC (6, each with its own 4K settings block).
